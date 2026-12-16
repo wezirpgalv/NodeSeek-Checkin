@@ -2,7 +2,7 @@ name: Daily NodeSeek Check-In
 
 on:
   schedule:
-    - cron: '0 0 * * *'
+    - cron: '03 02 * * *'
   workflow_dispatch:
 
 jobs:
